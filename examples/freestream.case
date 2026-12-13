@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: MIT
+case = freestream
+nx = 40
+ny = 20
+mach = 0.5
+angle = 10
+density = 1
+pressure = 1
+bc.xmin = far_field
+bc.xmax = far_field
+bc.ymin = far_field
+bc.ymax = far_field
+steps = 20
+cfl = 0.5
+output = freestream.vtu

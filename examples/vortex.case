@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: MIT
+case = vortex
+nx = 40
+ny = 40
+steps = 10
+cfl = 0.25
+flux = hllc
+reconstruction = muscl
+integrator = ssp_rk3
+output = vortex.vtu

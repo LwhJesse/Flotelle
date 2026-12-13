@@ -1,0 +1,5 @@
+case = flat_plate
+nx = 24
+ny = 16
+cfl = 0.4
+steps = 40

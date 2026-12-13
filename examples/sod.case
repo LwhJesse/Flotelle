@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: MIT
+case = sod
+nx = 160
+ny = 2
+steps = 80
+cfl = 0.2
+flux = hllc
+reconstruction = muscl
+integrator = ssp_rk3
+output = sod.vtu
+checkpoint = sod.chk

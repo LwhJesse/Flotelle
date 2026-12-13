@@ -1,0 +1,5 @@
+case = wedge
+nx = 32
+ny = 16
+cfl = 0.4
+steps = 50

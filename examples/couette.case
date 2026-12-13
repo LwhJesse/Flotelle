@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: MIT
+case = couette
+nx = 12
+ny = 12
+steps = 10
+cfl = 0.2
+flux = hllc
+reconstruction = first_order
+integrator = ssp_rk3
+output = couette.vtu

@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: MIT
+case = shu_osher
+nx = 200
+ny = 1
+steps = 100
+cfl = 0.15
+flux = hllc
+reconstruction = muscl
+integrator = ssp_rk3
